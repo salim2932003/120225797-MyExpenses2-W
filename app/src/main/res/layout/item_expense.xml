@@ -16,8 +16,6 @@
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:padding="16dp">
-
-        <!-- نقطة لونية جانبية أنيقة -->
         <View
             android:layout_width="4dp"
             android:layout_height="36dp"
